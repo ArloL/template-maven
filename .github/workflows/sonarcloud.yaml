@@ -80,6 +80,8 @@ jobs:
         key: ${{ runner.os }}-sonar
         path: ~/.sonar/cache
         restore-keys: ${{ runner.os }}-sonar
+    - name: Setup Maven wrapper
+      uses: ArloL/setup-maven-wrapper@fd611b34066da1ff3c0d844963190cfd3394feba # v2612.0.104
     - name: Build and analyze
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
