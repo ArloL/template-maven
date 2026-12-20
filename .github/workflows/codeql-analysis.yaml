@@ -79,7 +79,7 @@ jobs:
       with:
         languages: ${{ matrix.language }}
     - name: Setup Maven wrapper
-      uses: ArloL/setup-maven-wrapper@fd611b34066da1ff3c0d844963190cfd3394feba # v2612.0.104
+      uses: ArloL/setup-maven-wrapper@1f108cfe18e9f9ac71ee18e4ac9fa2741fd021ce # v2612.0.107
     - name: Autobuild
       uses: github/codeql-action/autobuild@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
     - name: Perform CodeQL Analysis
