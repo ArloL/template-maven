@@ -91,7 +91,7 @@ jobs:
         path: ~/.m2/repository
         restore-keys: ${{ runner.os }}-${{ runner.arch }}-maven-
     - name: Setup Maven wrapper
-      uses: ArloL/setup-maven-wrapper@fd611b34066da1ff3c0d844963190cfd3394feba # v2612.0.104
+      uses: ArloL/setup-maven-wrapper@1f108cfe18e9f9ac71ee18e4ac9fa2741fd021ce # v2612.0.107
     - name: Build with Maven
       run: |
         set -o xtrace
@@ -133,7 +133,7 @@ jobs:
         path: ~/.m2/repository
         restore-keys: ${{ runner.os }}-${{ runner.arch }}-maven-
     - name: Setup Maven wrapper
-      uses: ArloL/setup-maven-wrapper@fd611b34066da1ff3c0d844963190cfd3394feba # v2612.0.104
+      uses: ArloL/setup-maven-wrapper@1f108cfe18e9f9ac71ee18e4ac9fa2741fd021ce # v2612.0.107
     - name: Build with Maven
       run: |
         set -o xtrace
@@ -176,7 +176,7 @@ jobs:
         path: ~/.m2/repository
         restore-keys: ${{ runner.os }}-${{ runner.arch }}-maven-
     - name: Setup Maven wrapper
-      uses: ArloL/setup-maven-wrapper@fd611b34066da1ff3c0d844963190cfd3394feba # v2612.0.104
+      uses: ArloL/setup-maven-wrapper@1f108cfe18e9f9ac71ee18e4ac9fa2741fd021ce # v2612.0.107
     - name: Build with Maven
       run: |
         .\mvnw --batch-mode -Dsha1="$env:GITHUB_SHA" -Drevision="$env:REVISION" verify
@@ -258,7 +258,7 @@ jobs:
         cache: false
         version: ${{ env.MISE_VERSION }}
     - name: Setup Maven wrapper
-      uses: ArloL/setup-maven-wrapper@fd611b34066da1ff3c0d844963190cfd3394feba # v2612.0.104
+      uses: ArloL/setup-maven-wrapper@1f108cfe18e9f9ac71ee18e4ac9fa2741fd021ce # v2612.0.107
     - name: Publish to GitHub Packages Apache Maven
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
