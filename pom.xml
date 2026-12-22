@@ -63,7 +63,7 @@
 				<configuration>
 					<rules>
 						<requireMavenVersion>
-							<version>3.10.1</version>
+							<version>3.10.3</version>
 						</requireMavenVersion>
 						<requirePluginVersions />
 						<bannedDependencies>
