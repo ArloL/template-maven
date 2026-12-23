@@ -66,7 +66,7 @@ jobs:
     - uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
       env:
         # renovate: datasource=github-releases depName=jdx/mise extractVersion=^v(?<version>.+)
-        MISE_VERSION: 2026.12.8
+        MISE_VERSION: 2026.12.9
       with:
         cache: false
         version: ${{ env.MISE_VERSION }}
