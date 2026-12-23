@@ -59,7 +59,7 @@ jobs:
     - name: Bump version and push tag
       id: tag
       if: ${{ github.ref == 'refs/heads/main' }}
-      uses: ArloL/calver-tag-action@ad9fcfd6b98668a90080ffc070776de692f65d64 # v2612.0.103
+      uses: ArloL/calver-tag-action@1264bb784bf12f5ccfc8eaa7c715781e6c5c75f0 # v2612.0.104
     - id: output
       env:
         NEW_VERSION: ${{ steps.tag.outputs.new_version }}
