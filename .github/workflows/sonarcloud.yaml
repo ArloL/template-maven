@@ -55,6 +55,7 @@ jobs:
       )
     runs-on: ubuntu-latest
     environment: sonarcloud
+    timeout-minutes: 30
     permissions:
       contents: read
     steps:
@@ -92,6 +93,7 @@ jobs:
         # required status check, which also reports on the bumps we skip
         ./mvnw \
           --batch-mode \
+          -Daether.remoteRepositoryFilter.prefixes=false \
           -Dsha1="${GITHUB_SHA}" \
           -Dsonar.qualitygate.wait=true \
           verify \
@@ -107,6 +109,7 @@ jobs:
     # ourselves if necessary
     if: always()
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
     - run: echo "Use this job as the required status check of this workflow"
     - name: Check that all jobs were successful
